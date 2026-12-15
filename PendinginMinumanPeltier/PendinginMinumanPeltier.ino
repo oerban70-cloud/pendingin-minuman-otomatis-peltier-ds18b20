@@ -1,4 +1,9 @@
 /*
+ * Video YouTube (Short): https://youtube.com/shorts/QdIHKjWO3qo
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
+/*
   Pendingin Minuman Otomatis dengan Peltier + DS18B20 — ESP32
   ==========================================================
   Cara kerja:
